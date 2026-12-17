@@ -1,2 +1,122 @@
-# p1-analise-viabilidade-ia
-Projeto P1 do Programa de Capacitação em Desenvolvimento de Agentes de IA - análise de viabilidade, riscos e recomendações para uso de LLMs em processos de atendimento acadêmico.
+# P1 - Análise de Viabilidade de IA
+
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-orange)
+![IA](https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-LLM-purple)
+![Análise](https://img.shields.io/badge/Projeto-An%C3%A1lise%20de%20Viabilidade-blue)
+![GitHub](https://img.shields.io/badge/GitHub-Versionamento-black?logo=github)
+
+## Sobre o projeto
+
+Projeto desenvolvido como parte do **Programa de Capacitação em Desenvolvimento de Agentes de IA**, utilizando a metodologia PBL (Problem-Based Learning).
+
+**O P1 tem como propósito analisar a viabilidade do uso de Inteligência Artificial, especialmente Modelos de Linguagem de Grande Escala (LLMs), em processos de atendimento de uma instituição de ensino digital.**
+
+A proposta parte de um cenário organizacional no qual a instituição recebe milhares de mensagens de estudantes relacionadas a questões administrativas e acadêmicas, considerando a possibilidade de utilizar IA para apoiar atividades de atendimento, classificação, encaminhamento e elaboração de respostas.
+
+## Objetivo
+
+Avaliar criticamente quais atividades podem se beneficiar da utilização de inteligência artificial, considerando seus benefícios, limitações, riscos e alternativas convencionais.
+
+O projeto busca produzir uma recomendação técnica fundamentada, identificando quando utilizar IA, quando exigir supervisão humana, quando adotar soluções não baseadas em IA e quando não implementar determinadas funcionalidades nas condições atuais.
+
+## Contexto do problema
+
+A instituição de ensino digital recebe solicitações relacionadas a diferentes assuntos, entre eles:
+
+- Matrícula e documentação;
+- Pagamentos e questões financeiras;
+- Calendário acadêmico;
+- Notas e avaliações;
+- Acesso ao ambiente virtual;
+- Outras solicitações administrativas.
+
+A proposta institucional considera diferentes possibilidades de automação, desde a classificação de mensagens até o apoio a decisões acadêmicas e financeiras.
+
+Entretanto, essas atividades apresentam diferentes níveis de complexidade e impacto. Por isso, cada funcionalidade deverá ser analisada individualmente, considerando sua finalidade, entradas, resultados esperados, riscos e possíveis alternativas.
+
+## Metodologia
+
+O projeto será desenvolvido em três níveis sucessivos:
+
+### Nível Básico
+
+Compreensão e decomposição do problema, análise inicial de funcionalidades e elaboração de um primeiro prompt protótipo, com execução de exemplos fictícios.
+
+### Nível Intermediário
+
+Experimentação e aprimoramento de prompts, definição de critérios de avaliação, construção de casos de teste e comparação dos resultados obtidos.
+
+### Nível Avançado
+
+Consolidação da análise de riscos éticos, legais e operacionais, definição de medidas de mitigação e elaboração da recomendação técnica final, incluindo a avaliação da viabilidade de um piloto de baixo risco.
+
+## Escopo e cuidados
+
+O projeto tem caráter analítico e experimental. Não prevê o desenvolvimento de um sistema de atendimento em produção ou a integração com sistemas acadêmicos.
+
+Os experimentos utilizarão exclusivamente dados fictícios ou adequadamente anonimizados, sem o envio de mensagens reais de estudantes.
+
+Também serão consideradas alternativas convencionais, como regras fixas, formulários estruturados, menus de atendimento, perguntas frequentes e encaminhamento manual.
+
+## Estrutura do repositório
+
+A organização dos arquivos acompanhará a evolução das atividades e dos entregáveis do projeto.
+
+```text
+p1-analise-viabilidade-ia/
+│
+├── README.md
+├── MEMORANDO_TECNICO.md
+│
+├── docs/
+│   ├── analise_funcionalidades.md
+│   ├── riscos_e_mitigacoes.md
+│   └── proposta_piloto.md
+│
+├── prompts/
+│   ├── prompt_v1.md
+│   ├── prompt_v2.md
+│   └── prompt_v3.md
+│
+├── testes/
+│   ├── casos_teste.md
+│   └── criterios_avaliacao.md
+│
+├── resultados/
+│   ├── resultados_testes.md
+│   └── analise_falhas.md
+│
+└── evidencias/
+```
+
+*Estrutura prevista, sujeita a ajustes conforme a evolução das atividades.*
+
+## Ferramentas utilizadas
+
+- Git e GitHub — versionamento e documentação do projeto;
+- Markdown — elaboração dos documentos técnicos;
+- Interface de LLM — experimentação e avaliação dos prompts.
+
+## Evolução do projeto
+
+- [ ] Nível Básico — análise inicial e primeiro prompt protótipo.
+- [ ] Nível Intermediário — aprimoramento dos prompts e avaliação experimental.
+- [ ] Nível Avançado — análise de riscos e recomendação técnica final.
+
+## Entregáveis
+
+O principal artefato do projeto será o **[Memorando Técnico](MEMORANDO_TECNICO.md)**, reunindo as análises, experimentos, evidências e recomendações desenvolvidas ao longo dos três níveis.
+
+O repositório também conterá os materiais auxiliares utilizados nos experimentos, o vídeo de apresentação e as tags ou releases correspondentes a cada nível.
+
+## Status
+
+Projeto em fase de estruturação inicial do repositório.
+
+---
+
+**Autora:** Gleice Araújo
+
+**Programa:** Capacitação em Desenvolvimento de Agentes de IA — PBL
+
+**Projeto:** P1 — Análise de Viabilidade de IA
