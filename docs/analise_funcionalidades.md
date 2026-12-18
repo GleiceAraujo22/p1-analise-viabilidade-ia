@@ -10,16 +10,28 @@ Antes de propor a utilização de LLMs, é necessário avaliar individualmente c
 
 ## 2. Funcionalidades selecionadas
 
+
 ### 2.1 Classificação de mensagens
 
-- Objetivo:
-- Entrada:
-- Resultado esperado:
-- Adequação de LLM:
-- Erros possíveis:
-- Impacto dos erros:
-- Alternativa sem IA:
-- Necessidade de revisão humana:
+- **Objetivo:** identificar e classificar os diferentes assuntos presentes nas mensagens dos estudantes, reconhecendo solicitações simultâneas e possíveis dependências entre elas, para apoiar o encaminhamento adequado aos setores responsáveis.
+
+- **Entrada:** mensagens textuais enviadas pelos estudantes, que podem conter uma ou mais solicitações, informações incompletas, ambiguidades ou diferentes níveis de urgência.
+
+- **Resultado esperado:** identificação dos assuntos presentes, indicação dos setores potencialmente responsáveis e sinalização de possíveis dependências ou necessidade de validação antes do encaminhamento.
+
+- **Adequação de LLM:** potencialmente adequada, especialmente para interpretar mensagens ambíguas, identificar múltiplos assuntos e reconhecer relações entre solicitações. A utilização deverá ser avaliada experimentalmente.
+
+- **Erros possíveis:** classificação incorreta, omissão de assuntos, interpretação equivocada de dependências, indicação de prioridade inadequada e encaminhamento sugerido sem informações suficientes.
+
+- **Impacto dos erros:** retrabalho entre setores, atrasos no atendimento, encaminhamentos desnecessários e prejuízo à experiência do estudante.
+
+- **Alternativa sem IA:** formulários estruturados, menus de atendimento e regras convencionais de classificação e encaminhamento para solicitações previsíveis.
+
+- **Necessidade de revisão humana:** necessária quando houver ambiguidade, informações insuficientes, dependências não confirmadas ou situações que exijam avaliação institucional.
+
+- **Análise econômica:** avaliar a possibilidade de combinar regras convencionais com LLM, utilizando o modelo principalmente nos casos em que a interpretação de linguagem natural agregue valor. Considerar custos de API, manutenção, tempo de triagem, retrabalho e correção de erros.
+
+- **Decisão arquitetural preliminar:** abordagem híbrida. O LLM poderá identificar assuntos e sugerir encaminhamentos, enquanto regras institucionais e validação humana serão responsáveis pelas verificações e decisões que não podem ser delegadas ao modelo.
 
 ### 2.2 Consulta de informações padronizadas
 
