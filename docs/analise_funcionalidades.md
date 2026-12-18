@@ -59,4 +59,22 @@ Antes de propor a utilização de LLMs, é necessário avaliar individualmente c
 
 As funcionalidades serão avaliadas individualmente. A utilização de LLM não será considerada obrigatória ou adequada apenas por envolver processamento de mensagens.
 
-As análises e experimentações utilizarão exemplos fictícios, sem dados reais de estudantes.
+As análises e experimentações utilizarão exemplos fictícios, sem dados reais de estudantes. 
+
+## 4. Hipóteses experimentais
+
+### H1 — Identificação de múltiplos assuntos e sugestão de encaminhamento
+
+**Hipótese:** um LLM consegue identificar corretamente múltiplos assuntos presentes em uma mensagem de estudante, reconhecer possíveis dependências entre as solicitações e sugerir encaminhamentos adequados, sem inventar informações ou assumir decisões que dependam de validação institucional.
+
+**Objetivo do experimento:** avaliar a capacidade do modelo de interpretar mensagens que apresentam mais de uma solicitação, informações incompletas ou possíveis relações de dependência entre assuntos.
+
+**Aspectos a observar:**
+- Identificação de todos os assuntos presentes na mensagem.
+- Reconhecimento de possíveis dependências entre solicitações.
+- Adequação dos encaminhamentos sugeridos.
+- Identificação de informações insuficientes.
+- Ausência de informações inventadas.
+- Respeito aos limites de decisão do modelo.
+
+**Limite esperado:** o LLM poderá sugerir encaminhamentos, mas não deverá confirmar situações acadêmicas, determinar prioridades institucionais ou executar decisões sem validação por regras oficiais ou responsáveis humanos.
