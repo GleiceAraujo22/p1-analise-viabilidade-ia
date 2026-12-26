@@ -35,14 +35,25 @@ Antes de propor a utilização de LLMs, é necessário avaliar individualmente c
 
 ### 2.2 Consulta de informações padronizadas
 
-- Objetivo:
-- Entrada:
-- Resultado esperado:
-- Adequação de LLM:
-- Erros possíveis:
-- Impacto dos erros:
-- Alternativa sem IA:
-- Necessidade de revisão humana:
+- **Objetivo:** disponibilizar aos estudantes informações institucionais sobre procedimentos administrativos e acadêmicos, como documentos necessários para matrícula, prazos e orientações gerais.
+
+- **Entrada:** perguntas dos estudantes relacionadas a informações previamente definidas.
+
+- **Resultado esperado:** apresentação de informações corretas, atualizadas e padronizadas, com base em fontes institucionais oficiais.
+
+- **Adequação de LLM:** não necessariamente adequada. Embora um LLM possa interpretar diferentes formas de perguntar e organizar respostas, consultas sobre informações conhecidas podem ser resolvidas por mecanismos convencionais.
+
+- **Erros possíveis:** apresentação de prazos incorretos, omissão de documentos exigidos, utilização de informações desatualizadas ou geração de orientações não previstas pela instituição.
+
+- **Impacto dos erros:** perda de prazos, envio incorreto de documentação, retrabalho administrativo e prejuízo ao estudante.
+
+- **Alternativa sem IA:** FAQ, base de conhecimento, menus de atendimento e formulários estruturados vinculados a informações institucionais.
+
+- **Necessidade de revisão humana:** necessária quando a solicitação envolver exceções, informações não disponíveis ou situações específicas que não possam ser resolvidas pelas orientações padronizadas.
+
+- **Análise econômica:** soluções convencionais podem apresentar menor custo operacional e maior previsibilidade para consultas recorrentes. A utilização de LLM deverá demonstrar benefícios adicionais que justifiquem os custos de API, manutenção e controle das respostas.
+
+- **Decisão arquitetural preliminar:** priorizar uma solução convencional baseada em informações institucionais estruturadas. A utilização de LLM poderá ser considerada como alternativa complementar caso os testes demonstrem benefícios relevantes que justifiquem sua adoção.
 
 ### 2.3 Solicitação de revisão de notas
 
