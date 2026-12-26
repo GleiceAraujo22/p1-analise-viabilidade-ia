@@ -57,14 +57,25 @@ Antes de propor a utilização de LLMs, é necessário avaliar individualmente c
 
 ### 2.3 Solicitação de revisão de notas
 
-- Objetivo:
-- Entrada:
-- Resultado esperado:
-- Adequação de LLM:
-- Erros possíveis:
-- Impacto dos erros:
-- Alternativa sem IA:
-- Necessidade de revisão humana:
+- **Objetivo:** analisar solicitações de estudantes que questionam notas atribuídas em avaliações, organizando as informações apresentadas e identificando os aspectos que precisam ser verificados pela instituição.
+
+- **Entrada:** mensagem do estudante contendo a justificativa para solicitar a revisão, informações sobre a avaliação e, quando disponíveis, documentos ou evidências relacionados ao questionamento.
+
+- **Resultado esperado:** organização dos motivos apresentados, identificação de informações necessárias para análise e encaminhamento da solicitação ao responsável pela avaliação, sem determinar previamente se a nota deve ser alterada.
+
+- **Adequação de LLM:** limitada. Um LLM pode auxiliar na interpretação e organização do texto apresentado pelo estudante, mas não possui, por si só, autoridade ou contexto suficiente para avaliar corretamente o mérito acadêmico da solicitação.
+
+- **Erros possíveis:** interpretação equivocada da justificativa, desconsideração de evidências, apresentação de conclusões sem fundamento ou recomendação indevida de alteração ou manutenção da nota.
+
+- **Impacto dos erros:** prejuízo acadêmico ao estudante, decisões injustas, questionamentos institucionais e comprometimento da confiança no processo de avaliação.
+
+- **Alternativa sem IA:** formulário estruturado para solicitação de revisão, com campos específicos para identificação da avaliação, justificativa e envio de evidências, seguido de análise pelo responsável competente.
+
+- **Necessidade de revisão humana:** indispensável. A avaliação do pedido e qualquer decisão sobre alteração da nota devem permanecer sob responsabilidade dos profissionais competentes da instituição.
+
+- **Análise econômica:** um formulário estruturado e um fluxo convencional de análise podem atender à necessidade com menor complexidade e maior previsibilidade. O uso de LLM só deverá ser considerado caso a organização das solicitações demonstre benefício operacional relevante, sem substituir a avaliação humana.
+
+- **Decisão arquitetural preliminar:** não delegar a decisão acadêmica ao LLM. Priorizar um processo convencional com análise humana. A utilização de IA poderá ser considerada apenas como apoio à organização e síntese das solicitações, desde que sua contribuição seja demonstrada e os riscos sejam controlados.
 
 ## 3. Considerações iniciais
 
