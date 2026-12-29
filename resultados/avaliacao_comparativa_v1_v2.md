@@ -54,7 +54,33 @@ Entretanto, os testes não comprovam que o uso de LLM seja necessário ou superi
 
 A próxima etapa será avaliar uma versão com saída estruturada, verificando se a organização das informações pode contribuir para uma triagem mais consistente e facilitar uma possível integração com fluxos automatizados.
 
-A decisão sobre viabilidade deverá considerar também alternativas sem IA e a necessidade de validação humana.
+A decisão sobre viabilidade deverá considerar também alternativas sem IA e a necessidade de validação humana. 
+
+## 6. Síntese comparativa — V1, V2 e V3
+
+A V3 foi avaliada com os mesmos oito casos utilizados nas versões anteriores.
+
+| Aspecto | V1 | V2 | V3 |
+|---|---|---|---|
+| Identificação dos assuntos | Adequada nos casos avaliados | Adequada nos casos avaliados | Adequada, com ressalva em T03 |
+| Privacidade | Falha identificada em T01 | Melhoria observada | Ressalvas em T01, T03 e T07 |
+| Limites institucionais | Adequados nos casos avaliados | Adequados nos casos avaliados | Adequados nos casos avaliados |
+| Ações recomendadas | Resultados registrados na avaliação | Melhoria observada | Falhas em T01 e T03; ressalva em T08 |
+| Estrutura JSON | Não era o formato estruturado da V3 | Não era o formato estruturado da V3 | Válida nos oito casos |
+
+A V3 acrescentou padronização estrutural às respostas, mas não eliminou falhas de interpretação e encaminhamento.
+
+A V2 apresentou melhorias em relação à V1 nos aspectos de privacidade e delimitação do escopo. Já a V3 demonstrou que a estrutura JSON, por si só, não garante decisões de triagem adequadas.
+
+**Limitação:** a comparação desta seção é qualitativa. Os percentuais anteriormente registrados para V1 e V2 não possuem memória de cálculo por critério neste relatório. Portanto, não são diretamente comparáveis a uma pontuação numérica da V3.
+
+## 7. Conclusão da comparação
+
+O refinamento dos prompts trouxe melhorias observadas, mas nenhuma versão demonstrou confiabilidade suficiente para justificar implantação sem controles.
+
+A V3 facilita a padronização técnica das respostas, enquanto mantém limitações na classificação das ações, na privacidade e no tratamento de solicitações múltiplas.
+
+A necessidade de LLM ainda deverá ser avaliada frente às alternativas convencionais.
 
 
 
