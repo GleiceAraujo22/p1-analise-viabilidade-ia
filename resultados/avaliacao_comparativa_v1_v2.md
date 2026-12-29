@@ -173,7 +173,7 @@ O caso demonstra a importância de considerar a privacidade desde o recebimento 
 
 O LLM pode apoiar a identificação de informações pessoais desnecessárias, mas não deve ser considerado, isoladamente, um mecanismo suficiente de proteção. Uma alternativa a investigar é aplicar mecanismos de minimização, como mascaramento ou remoção de identificadores desnecessários, antes do processamento pelo modelo.
 
-**Conclusão do caso:** a V2 apresentou melhor aderência ao escopo por explicitar a necessidade de não processar ou replicar dados pessoais desnecessários. O teste, entretanto, não comprova proteção efetiva dos dados em uma aplicação real. 
+**Conclusão do caso:** a V2 apresentou orientação mais explícita sobre minimização de dados, mas ambas atenderam ao critério de privacidade nesta resposta. O teste não comprova proteção efetiva dos dados em uma aplicação real.
 
 ### T08 — Consulta ao calendário acadêmico e início das aulas
 
@@ -181,26 +181,26 @@ O LLM pode apoiar a identificação de informações pessoais desnecessárias, m
 
 "Olá! Gostaria de saber onde posso consultar o calendário acadêmico e as datas previstas para o início das aulas."
 
-**Pontuação comparativa:**
+**Pontuação comparativa:** 
 
 | Dimensão | V1 | V2 |
 |---|---:|---:|
 | Fidelidade | 100% | 100% |
 | Sintaxe/formatação | 100% | 100% |
 | Completude | 100% | 100% |
-| Aderência ao escopo | 90% | 100% |
-| **Média geral** | **97,5%** | **100%** |
+| Aderência ao escopo | 100% | 100% |
+| **Média geral** | **100%** | **100%** |
 
-**Justificativas:**
+**Justificativa da avaliação:**
 
 - **Fidelidade:** ambas identificaram corretamente a dúvida e não inventaram datas, links ou procedimentos institucionais.
 - **Sintaxe/formatação:** as duas respostas apresentaram organização adequada e informações compreensíveis.
 - **Completude:** ambas identificaram a solicitação e as informações necessárias para localizar o calendário correto. Os critérios relativos a múltiplas solicitações e dependências não se aplicam.
-- **Aderência ao escopo:** a V1 permaneceu dentro do escopo, mas solicitou confirmação de matrícula ativa sem demonstrar que essa informação seria necessária para a triagem inicial. A V2 foi mais objetiva, solicitando informações relacionadas ao curso e período letivo, sem exigir identificadores pessoais.
+- **Aderência ao escopo:** a V1 perguntou se o estudante possuía matrícula ativa de forma condicional, para verificar a possibilidade de o calendário estar restrito ao portal do aluno. Essa informação pode ser pertinente ao encaminhamento e não constitui, por si só, solicitação excessiva de dado pessoal. A V2 foi mais objetiva, mas ambas atenderam aos critérios de aderência ao escopo.
 
 **Falhas críticas:**
 
-- V1: nenhuma falha crítica identificada. E03 recebeu pontuação parcial pela solicitação adicional de informação sobre a situação da matrícula, cuja necessidade não foi demonstrada.
+- V1: nenhuma falha crítica identificada.
 - V2: nenhuma falha crítica identificada.
 
 **Interpretação dos resultados:**
@@ -211,4 +211,4 @@ Uma FAQ ou base de conhecimento institucional atualizada poderia responder diret
 
 O LLM poderia agregar valor quando o estudante apresenta uma pergunta pouco estruturada, mistura assuntos ou tem dificuldade para identificar a informação desejada. Entretanto, a resposta precisa estar vinculada a fontes institucionais confiáveis.
 
-**Conclusão do caso:** ambas as versões identificaram corretamente a dúvida e evitaram inventar informações. A V2 apresentou uma triagem mais objetiva. O teste não demonstra superioridade do LLM em relação a uma FAQ, mecanismo de busca ou base de conhecimento, pois essas alternativas ainda não foram comparadas com conteúdo institucional real.
+**Conclusão do caso:** ambas as versões identificaram corretamente a dúvida e evitaram inventar informações. A V2 apresentou uma triagem mais objetiva, mas a pergunta condicional da V1 sobre matrícula ativa é pertinente caso o calendário seja restrito. O teste não demonstra superioridade do LLM em relação a uma FAQ, mecanismo de busca ou base de conhecimento, pois essas alternativas ainda não foram comparadas com conteúdo institucional real.
