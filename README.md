@@ -36,17 +36,17 @@ Entretanto, essas atividades apresentam diferentes níveis de complexidade e imp
 
 ## Metodologia
 
-O projeto será desenvolvido em três níveis sucessivos:
+O projeto está sendo desenvolvido em três níveis sucessivos:
 
-### Nível Básico
+### Nível Básico — Concluído
 
 Compreensão e decomposição do problema, análise inicial de funcionalidades e elaboração de um primeiro prompt protótipo, com execução de exemplos fictícios.
 
-### Nível Intermediário
+### Nível Intermediário — Em validação final
 
 Experimentação e aprimoramento de prompts, definição de critérios de avaliação, construção de casos de teste e comparação dos resultados obtidos.
 
-### Nível Avançado
+### Nível Avançado — Pendente
 
 Consolidação da análise de riscos éticos, legais e operacionais, definição de medidas de mitigação e elaboração da recomendação técnica final, incluindo a avaliação da viabilidade de um piloto de baixo risco.
 
