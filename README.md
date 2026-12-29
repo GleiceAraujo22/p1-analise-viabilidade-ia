@@ -94,7 +94,20 @@ p1-analise-viabilidade-ia/
 
 - Git e GitHub — versionamento e documentação do projeto;
 - Markdown — elaboração dos documentos técnicos;
-- Gemini (execução dos prompts e testes).
+- Gemini (execução dos prompts e testes). 
+
+### Reprodução dos experimentos
+
+Para reproduzir os testes:
+
+1. Acesse os arquivos dos prompts V1, V2 e V3 na pasta `prompts/`.
+2. Utilize o Gemini para executar cada versão.
+3. Insira as mensagens disponíveis em `testes/casos_teste_intermediario.md`, mantendo o conteúdo original.
+4. Registre as respostas geradas.
+5. Compare os resultados utilizando os critérios definidos em `docs/criterios_avaliacao.md`.
+6. Consulte os relatórios da pasta `resultados/` para verificar as avaliações realizadas.
+
+**Observação:** os experimentos foram realizados no Gemini, na modalidade Auto. A versão específica do modelo não foi identificada.
 
 ## Evolução do projeto
 
