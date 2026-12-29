@@ -42,7 +42,7 @@ O projeto está sendo desenvolvido em três níveis sucessivos:
 
 Compreensão e decomposição do problema, análise inicial de funcionalidades e elaboração de um primeiro prompt protótipo, com execução de exemplos fictícios.
 
-### Nível Intermediário — Em validação final
+### Nível Intermediário — Concluído
 
 Experimentação e aprimoramento de prompts, definição de critérios de avaliação, construção de casos de teste e comparação dos resultados obtidos.
 
@@ -112,7 +112,7 @@ Para reproduzir os testes:
 ## Evolução do projeto
 
 - [x] Nível Básico
-- [ ] Nível Intermediário
+- [x] Nível Intermediário
 - [ ] Nível Avançado
 
 ## Entregáveis
@@ -123,7 +123,7 @@ O repositório também conterá os materiais auxiliares utilizados nos experimen
 
 ## Status
 
-Projeto em desenvolvimento, com os níveis Básico e Intermediário em fase de validação final. O próximo passo será a análise de riscos, governança e recomendação institucional, correspondente ao Nível Avançado.
+Projeto em desenvolvimento, com os níveis Básico e Intermediário concluído. O próximo passo será a análise de riscos, governança e recomendação institucional, correspondente ao Nível Avançado.
 
 ---
 
