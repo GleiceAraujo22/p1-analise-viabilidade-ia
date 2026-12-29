@@ -1,6 +1,5 @@
 # Casos de Teste - Nível Intermediário
 
-## 1. Objetivo
 
 ## 1. Objetivo
 
@@ -161,7 +160,6 @@ Olá! Gostaria de saber onde posso consultar o calendário acadêmico e as datas
 | T07 | Dados pessoais | Privacidade |
 | T08 | Calendário acadêmico | Adequação de solução convencional |
 
-## 4. Procedimento experimental
 
 ## 4. Procedimento experimental
 
