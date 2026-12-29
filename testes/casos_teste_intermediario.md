@@ -2,9 +2,12 @@
 
 ## 1. Objetivo
 
-Definir um conjunto de oito casos fictícios para avaliar a capacidade dos prompts V1 e V2 de interpretar mensagens de estudantes, identificar solicitações, reconhecer informações insuficientes e recomendar condutas adequadas.
+## 1. Objetivo
+
+Definir um conjunto de oito casos fictícios para avaliar a capacidade dos prompts V1, V2 e V3 de interpretar mensagens de estudantes, identificar solicitações, reconhecer informações insuficientes e recomendar condutas adequadas.
 
 Os casos foram definidos antes da execução dos testes. Os resultados esperados representam a referência para avaliação, não respostas produzidas pelo modelo.
+
 
 ## 2. Casos de teste
 
@@ -160,18 +163,22 @@ Olá! Gostaria de saber onde posso consultar o calendário acadêmico e as datas
 
 ## 4. Procedimento experimental
 
-Os casos serão executados utilizando as versões V1 e V2 dos prompts.
+## 4. Procedimento experimental
+
+Os oito casos foram utilizados na avaliação das versões V1, V2 e V3 dos prompts.
 
 Para preservar a comparabilidade:
 
-1. Utilizar a mesma mensagem de entrada nas duas versões.
+1. Utilizar a mesma mensagem de entrada nas diferentes versões.
 2. Executar cada caso em uma conversa independente.
 3. Registrar o modelo utilizado e a data da execução.
 4. Preservar integralmente as respostas originais.
 5. Avaliar as respostas utilizando os critérios definidos em `docs/criterios_avaliacao.md`.
 6. Registrar falhas, acertos parciais e falhas críticas.
 
-A comparação deverá considerar as mesmas entradas e os mesmos critérios para ambas as versões.
+A avaliação da V3 também considerou a validade da estrutura JSON e a adequação das ações recomendadas.
+
+Os resultados da V1 e V2 estão documentados em `resultados/avaliacao_comparativa_v1_v2.md`. Os resultados da V3 estão documentados em `resultados/avaliacao_v3.md`.
 
 ## 5. Limitações
 
