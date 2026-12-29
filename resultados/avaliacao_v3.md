@@ -85,4 +85,4 @@ A estrutura JSON facilita a organização e a validação técnica das respostas
 
 Os resultados não justificam, isoladamente, a implantação de um LLM. A comparação com alternativas convencionais e a análise dos riscos institucionais continuam necessárias.
 
-A V3 deve ser considerada um protótipo experimental, não uma solução pronta para produção.
+A V3 deve ser considerada um protótipo experimental, não uma solução pronta para produção. 
