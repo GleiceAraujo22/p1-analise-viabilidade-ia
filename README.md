@@ -63,30 +63,29 @@ Também serão consideradas alternativas convencionais, como regras fixas, formu
 A organização dos arquivos acompanhará a evolução das atividades e dos entregáveis do projeto.
 
 ```text
+
 p1-analise-viabilidade-ia/
-│
-├── README.md
-├── MEMORANDO_TECNICO.md
 │
 ├── docs/
 │   ├── analise_funcionalidades.md
-│   ├── riscos_e_mitigacoes.md
-│   └── proposta_piloto.md
-│
-├── prompts/
-│   ├── prompt_v1.md
-│   ├── prompt_v2.md
-│   └── prompt_v3.md
-│
-├── testes/
-│   ├── casos_teste.md
+│   ├── escopo_experimental_intermediario.md
 │   └── criterios_avaliacao.md
 │
-├── resultados/
-│   ├── resultados_testes.md
-│   └── analise_falhas.md
+├── prompts/
+│   ├── prompt_v1_classificacao.md
+│   ├── prompt_v2_classificacao.md
+│   └── prompt_v3_classificacao.md
 │
-└── evidencias/
+├── testes/
+│   └── casos_teste_intermediario.md
+│
+├── resultados/
+│   ├── testes_iniciais.md
+│   ├── avaliacao_comparativa_v1_v2.md
+│   ├── avaliacao_v3.md
+│   └── avaliacao_alternativas_convencionais.md
+│
+└── README.md
 ```
 
 *Estrutura prevista, sujeita a ajustes conforme a evolução das atividades.*
@@ -95,13 +94,13 @@ p1-analise-viabilidade-ia/
 
 - Git e GitHub — versionamento e documentação do projeto;
 - Markdown — elaboração dos documentos técnicos;
-- Interface de LLM — experimentação e avaliação dos prompts.
+- Gemini (execução dos prompts e testes).
 
 ## Evolução do projeto
 
-- [ ] Nível Básico — análise inicial e primeiro prompt protótipo.
-- [ ] Nível Intermediário — aprimoramento dos prompts e avaliação experimental.
-- [ ] Nível Avançado — análise de riscos e recomendação técnica final.
+- [x] Nível Básico
+- [ ] Nível Intermediário
+- [ ] Nível Avançado
 
 ## Entregáveis
 
@@ -111,7 +110,7 @@ O repositório também conterá os materiais auxiliares utilizados nos experimen
 
 ## Status
 
-Projeto em fase de estruturação inicial do repositório.
+Projeto em desenvolvimento, com os níveis Básico e Intermediário em fase de validação final. O próximo passo será a análise de riscos, governança e recomendação institucional, correspondente ao Nível Avançado.
 
 ---
 
