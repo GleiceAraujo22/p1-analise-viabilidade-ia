@@ -1,6 +1,6 @@
 # P1 - Análise de Viabilidade de IA
 
-![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-orange)
+![Status](https://img.shields.io/badge/Status-Em%20finaliza%C3%A7%C3%A3o-orange)
 ![IA](https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-LLM-purple)
 ![Análise](https://img.shields.io/badge/Projeto-An%C3%A1lise%20de%20Viabilidade-blue)
 ![GitHub](https://img.shields.io/badge/GitHub-Versionamento-black?logo=github)
@@ -9,9 +9,9 @@
 
 Projeto desenvolvido como parte do **Programa de Capacitação em Desenvolvimento de Agentes de IA**, utilizando a metodologia PBL (Problem-Based Learning).
 
-**O P1 tem como propósito analisar a viabilidade do uso de Inteligência Artificial, especialmente Modelos de Linguagem de Grande Escala (LLMs), em processos de atendimento de uma instituição de ensino digital.**
+O P1 tem como propósito analisar a viabilidade do uso de Inteligência Artificial, especialmente Modelos de Linguagem de Grande Escala (LLMs), em processos de atendimento de uma instituição de ensino digital.
 
-A proposta parte de um cenário organizacional no qual a instituição recebe milhares de mensagens de estudantes relacionadas a questões administrativas e acadêmicas, considerando a possibilidade de utilizar IA para apoiar atividades de atendimento, classificação, encaminhamento e elaboração de respostas.
+A proposta parte de um cenário organizacional no qual a instituição recebe milhares de mensagens de estudantes relacionadas a questões administrativas, financeiras e acadêmicas, considerando a possibilidade de utilizar IA para apoiar atividades de atendimento, classificação e encaminhamento.
 
 ## Objetivo
 
@@ -30,46 +30,44 @@ A instituição de ensino digital recebe solicitações relacionadas a diferente
 - Acesso ao ambiente virtual;
 - Outras solicitações administrativas.
 
-A proposta institucional considera diferentes possibilidades de automação, desde a classificação de mensagens até o apoio a decisões acadêmicas e financeiras.
-
-Entretanto, essas atividades apresentam diferentes níveis de complexidade e impacto. Por isso, cada funcionalidade deverá ser analisada individualmente, considerando sua finalidade, entradas, resultados esperados, riscos e possíveis alternativas.
+As possibilidades de automação apresentam diferentes níveis de complexidade e impacto. Por isso, cada funcionalidade é analisada individualmente, considerando sua finalidade, entradas, resultados esperados, riscos e possíveis alternativas.
 
 ## Metodologia
 
-O projeto está sendo desenvolvido em três níveis sucessivos:
+O projeto foi desenvolvido em três níveis sucessivos:
 
-### Nível Básico — Concluído
+### Nível Básico - Concluído
 
 Compreensão e decomposição do problema, análise inicial de funcionalidades e elaboração de um primeiro prompt protótipo, com execução de exemplos fictícios.
 
-### Nível Intermediário — Concluído
+### Nível Intermediário - Concluído
 
-Experimentação e aprimoramento de prompts, definição de critérios de avaliação, construção de casos de teste e comparação dos resultados obtidos.
+Experimentação e aprimoramento de prompts V1, V2 e V3, definição de critérios de avaliação, construção de casos de teste e análise dos resultados obtidos.
 
-### Nível Avançado — Pendente
+### Nível Avançado - Em finalização
 
-Consolidação da análise de riscos éticos, legais e operacionais, definição de medidas de mitigação e elaboração da recomendação técnica final, incluindo a avaliação da viabilidade de um piloto de baixo risco.
+Consolidação da análise de viabilidade, comparação entre alternativas, avaliação econômica, identificação de riscos e medidas de mitigação, análise de maturidade tecnológica e elaboração da recomendação institucional.
 
 ## Escopo e cuidados
 
-O projeto tem caráter analítico e experimental. Não prevê o desenvolvimento de um sistema de atendimento em produção ou a integração com sistemas acadêmicos.
+O projeto possui caráter analítico e experimental. Não contempla o desenvolvimento de um sistema de atendimento em produção ou a integração com sistemas acadêmicos.
 
-Os experimentos utilizarão exclusivamente dados fictícios ou adequadamente anonimizados, sem o envio de mensagens reais de estudantes.
+Os experimentos foram realizados exclusivamente com mensagens fictícias, sem utilização de dados reais de estudantes.
 
-Também serão consideradas alternativas convencionais, como regras fixas, formulários estruturados, menus de atendimento, perguntas frequentes e encaminhamento manual.
+Também foram consideradas alternativas convencionais, como regras determinísticas, formulários estruturados, menus de atendimento, perguntas frequentes e encaminhamento humano.
 
 ## Estrutura do repositório
 
-A organização dos arquivos acompanhará a evolução das atividades e dos entregáveis do projeto.
-
 ```text
-
 p1-analise-viabilidade-ia/
 │
 ├── docs/
 │   ├── analise_funcionalidades.md
 │   ├── escopo_experimental_intermediario.md
-│   └── criterios_avaliacao.md
+│   ├── criterios_avaliacao.md
+│   ├── matriz_comparativa_solucoes.md
+│   ├── matriz_riscos_mitigacoes.md
+│   └── recomendacao_institucional.md
 │
 ├── prompts/
 │   ├── prompt_v1_classificacao.md
@@ -85,16 +83,15 @@ p1-analise-viabilidade-ia/
 │   ├── avaliacao_v3.md
 │   └── avaliacao_alternativas_convencionais.md
 │
+├── MEMORANDO_TECNICO.md
 └── README.md
 ```
 
-*Estrutura prevista, sujeita a ajustes conforme a evolução das atividades.*
-
 ## Ferramentas utilizadas
 
-- Git e GitHub — versionamento e documentação do projeto;
-- Markdown — elaboração dos documentos técnicos;
-- Gemini (execução dos prompts e testes). 
+- **Git e GitHub:** versionamento e documentação do projeto.
+- **Markdown:** elaboração dos documentos técnicos.
+- **Gemini:** execução dos prompts e experimentos.
 
 ### Reprodução dos experimentos
 
@@ -113,17 +110,18 @@ Para reproduzir os testes:
 
 - [x] Nível Básico
 - [x] Nível Intermediário
-- [ ] Nível Avançado
+- [x] Nível Avançado — documentação e análise técnica concluídas
+- [ ] Revisão final e apresentação do projeto
 
 ## Entregáveis
 
-O principal artefato do projeto será o **[Memorando Técnico](MEMORANDO_TECNICO.md)**, reunindo as análises, experimentos, evidências e recomendações desenvolvidas ao longo dos três níveis.
+O principal artefato do projeto é o **[Memorando Técnico](MEMORANDO_TECNICO.md)**, que consolida as análises, experimentos, evidências, limitações e recomendações desenvolvidas ao longo dos três níveis.
 
-O repositório também conterá os materiais auxiliares utilizados nos experimentos, o vídeo de apresentação e as tags ou releases correspondentes a cada nível.
+O repositório também reúne os prompts, casos de teste, avaliações, matrizes de comparação e riscos, além dos materiais complementares de apresentação.
 
 ## Status
 
-Projeto em desenvolvimento, com os níveis Básico e Intermediário concluído. O próximo passo será a análise de riscos, governança e recomendação institucional, correspondente ao Nível Avançado.
+Projeto em fase de finalização documental e preparação da apresentação. Os três níveis de análise foram desenvolvidos, com recomendação institucional fundamentada nos experimentos e nas limitações identificadas.
 
 ---
 
